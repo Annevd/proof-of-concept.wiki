@@ -31,9 +31,19 @@ Welcome to the proof-of-concept wiki!
 ## DoD
 
 - [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
-- [x] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren (_Denk aan briefing/debriefing, porject board en/of teamcanvas_)
-- [x] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen (_Denk aan schetsen, wireflows, breakdownschetsen, sitemap, uml diagram en een styleguide_)
-- [x] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren (_Denk aan zero states, rafactoren, server & client side js, partials, view transitions, html, css, ejs, node, responsiveness, mobile first en PE_)
-- [x] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten (_Denk aan live zetten met Render, eventuele branches & pull requests_)
-- [x] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren (_Denk aan user tests, lighthouse tests over toegankelijkheid en performance, keyboard tests, screenreader tests, sprint reviews, code/design reviews, etc._)
+- [x] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren 
+
+(_Denk aan briefing/debriefing, porject board en/of teamcanvas_)
+- [x] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen 
+
+(_Denk aan schetsen, wireflows, breakdownschetsen, sitemap, uml diagram en een styleguide_)
+- [x] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren 
+
+(_Denk aan zero states, rafactoren, server & client side js, partials, view transitions, html, css, ejs, node, responsiveness, mobile first en PE_)
+- [x] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten 
+
+(_Denk aan live zetten met Render, eventuele branches & pull requests_)
+- [x] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren 
+
+(_Denk aan user tests, lighthouse tests over toegankelijkheid en performance, keyboard tests, screenreader tests, sprint reviews, code/design reviews, etc._)
 - [x] De code staat op Github en heeft een live url
