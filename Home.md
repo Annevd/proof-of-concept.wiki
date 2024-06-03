@@ -11,7 +11,7 @@ Welcome to the proof-of-concept wiki!
 
 ### Overig
 
-- [🏃‍♀️ Sprint review]()
+- [🏃‍♀️ Sprint review](https://github.com/Annevd/proof-of-concept/wiki/Sprint-review)
 
 ## Sprint planning
 
