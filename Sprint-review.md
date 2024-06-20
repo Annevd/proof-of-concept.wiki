@@ -27,8 +27,13 @@ Ook wordt je scrollpositie niet onthouden wanneer je naar een andere pagina en w
 
 ## Wat ging er goed?
 
-- 
+- Het toevoegen van scroll driven animations
+- Grid layouts
+- Het gebruik van subgrid
 
 ## Wat kon beter?
 
-- 
+- Het organiseren en compact houden van mijn CSS
+- Responsiveness en logische media queries
+- Het designen, ik blijf dit enorm lastig vinden
+- Meer gebruik maken van partials
